@@ -12,8 +12,9 @@
         "reveal": "never",
         "focus": false,     
         "panel": "dedicated",
-        "showReuseMessage": false,
+        "showReuseMessage": false
       }
       "runOptions": { "runOn": "folderOpen" }
     }
+  ]
 }
